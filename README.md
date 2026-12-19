@@ -8,7 +8,7 @@ See the `LICENSE` file for details.
 LIVE DEMO LINK:
 [https://aegisflow-frontend.onrender.com/]
 
-> AI API Gateway for secure, reliable,and cost-aware AI  integrations.
+> AI API Gateway for secure, reliable,and cost-aware AI integrations.
 
 AegisFlow is an **AI API Gateway** that sits between an application and external AI providers.
 
