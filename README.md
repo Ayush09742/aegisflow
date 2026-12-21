@@ -10,7 +10,7 @@ LIVE DEMO LINK:
 
 > AI API Gateway for secure, reliable,and cost-aware AI integrations.
 
-AegisFlow is an **AI API Gateway** that sits between an application and  external AI providers.
+AegisFlow is an **AI API Gateway** that sits between an application and external AI providers.
 
 It provides a centralized layer for:
 
